@@ -1340,7 +1340,7 @@ R^{\alpha}{}_{\beta\gamma\delta} &= R\left( E^\alpha, E_\beta, E_\gamma, E_\delt
 In the penultimate line the lowering of the $ \alpha$ index is allowed because of the tetrad is rigid, and so, for example, $ \tt{ \eta }{}{ \alpha \sigma} \partial_{ \gamma} \tt{ \omega}{ \sigma}{ \beta \delta}= \partial_{ \gamma} \lera{ \tt{ \eta}{}{ \alpha \sigma} \tt{ \omega}{ \sigma}{ \beta \delta}}= \partial_{ \gamma} \tt{ \omega}{}{ \alpha \beta \delta}$. 
 \subsection{Tensor Valued Forms and Exterior Derivatives}
 
-\subsubsection{Torsion and Curvature 2-forms}
+\subsubsection{Torsion and Curvature 2-forms} 
 We will first simply define the Torsion and Curvature 2-forms, then show that these definitions work. There are other ways of arriving at these definitions that might be more direct, but since we have to memorize these anyway, we will simply state the definition without motivation. 
 
 The torsion 2-form is defined as (suppressing the Latin indices),
@@ -1389,18 +1389,267 @@ Now, \begin{align*}
 
 \section{Newmann-Penrose Formalism}
 
+In the Newman-Penrose formalism, the tetrad that we use is actually null tetrads. We name the tetrad basis as follows,
 
+\begin{align*}
+   E_\mu{}^a &= \left( l^a, n^a, m^a, \overline{m}^a \right) \numberthis \label{dummy19}
+\end{align*}
 
+where
+\begin{align*}
+E_1{}^a &= l^a \\
+E_2{}^a &= n^a \\
+E_3{}^a &= m^a \\
+E_4{}^a &= \overline{m}^a \numberthis \label{dummy18}
+\end{align*}
 
+The tetrad satisfies the following orthogonality properties,
 
+\begin{gather*}
+l_a l^a = n_a n^a = m_a m^a = \overline{m}_a \overline{m}^a = 0 \\
+l_a m^a = l_a \overline{m}^a = n_a m^a = n_a \overline{m}^a = 0\\
+l_a n^a = -1; \quad m_a \overline{m}^a = 1  \numberthis \label{dummy17}
+\end{gather*}
 
+In the tetrad basis, the metric components are given by $ \tt{ \eta}{ }{ \mu\nu}=  g_{ \mu \nu}= g \lera{ \tt{E}{}{ \mu}, \tt{E}{}{ \nu}}$. Based on this, we have,
+\[
+\eta_{\alpha\beta} =
+\begin{bmatrix}
+0 & -1 & 0 & 0 \\
+-1 & 0 & 0 & 0 \\
+0 & 0 & 0 & 1 \\
+0 & 0 & 1 & 0
+\end{bmatrix}
+\Leftrightarrow
+\eta^{\alpha\beta} = \left[ \text{same matrix} \right]
+\]
 
+It is easy to see that the only nonzero components are $ \tt{ \eta}{}{12}= g \lera{l,n}= l_a n^a = -1= \tt{ \eta}{}{21}$ and $ \tt{ \eta}{}{34}= g \lera{ m, \overline{m}}= m_a \overline{m}^a= 1= \tt{ \eta}{}{43}$.
 
+To express the metric $g_{ab}$ in terms of the tetrad, we write,
+\begin{align*}
+g^{ab} &= \eta^{\alpha\beta} E_\alpha{}^a E_\beta{}^b \\
+&= \eta^{12}\, l^a n^b + \eta^{21}\, n^a l^b + \eta^{34}\, m^a \overline{m}^b + \eta^{43}\, \overline{m}^a m^b \\
+&= -l^a n^b - n^a l^b + m^a \overline{m}^b + \overline{m}^a m^b \\
+\Rightarrow g_{ab} &= -l_a n_b - n_a l_b + m_a \overline{m}_b + \overline{m}_a m_b \numberthis \label{dummy20}
+\end{align*}
 
+In the following, we will define the NP quantities and the NP equations relating those quantities. Due to the differences in sign conventions (both the $ +---$ vs $ -+++$ sign convention and the convention in the Ricci identity), there might be slight differences in the definitions. We will first define everything without committing to a definite sign convention and after that we will declare our specific sign convention.
 
+We define two quantities $ s$ and $ q$ as follows,
 
+\begin{align*} 
+   s =
+\begin{cases}
+  +1,  & \lera{+---} \\
+  -1,   & \lera{-+++} \numberthis \label{dummy21}
+\end{cases}
+\end{align*}
 
+The quantity $q $ is defined by $ [ \nabla_a, \nabla_b]v^m = q \tt{R}{m}{nab} \tt{v}{n}{}$ where $ q = \pm 1$.
 
+The possible non-zero inner products between the tetrad vectors are given by,
 
+\begin{align*}
+    l_a n^a &= s \\
+    m_a \overline{m}^a &= -s \numberthis \label{dummy22}
+\end{align*}
 
+The metric is now given in the tetrad basis as,
 
+\begin{align*}
+    \eta_{ \alpha \beta} &= s \begin{bmatrix}
+        0 & 1 & 0 & 0 \\
+        1 & 0 & 0 & 0 \\
+        0 & 0 & 0 & -1 \\
+        0 & 0 & -1 & 0
+    \end{bmatrix} \numberthis \label{dummy23}
+\end{align*}
+
+We define the directional derivatives along the tetrad vectors as,
+
+\begin{align*}
+    \ND &= l^a \nabla_a \\
+    \NDelta &= n^a \nabla_a \\
+    \Ndelta &= m^a \nabla_a \\
+    \Ndeltabar &= \overline{m}^a \nabla_a \numberthis \label{dummy24}
+\end{align*}
+
+The spin coefficients are given by,
+
+\begin{tcolorbox}[
+    colback=green!5,
+    colframe=black!70,
+    boxrule=0.5pt,
+    arc=2mm,
+    title={Spin coefficients},
+    enhanced,
+    breakable,
+    segmentation style={solid, line width=0.5pt}
+]
+\centering\textbf{General definitions}\strut
+\begin{align*}
+    \kappa &= s\, m^a \ND l_a = s \;\tt{ \omega}{}{311} \\
+    \sigma &= s\, m^a \Ndelta l_a = s \;\tt{ \omega}{}{313} \\
+    \lambda &= s\, n^a \Ndeltabar \overline{m}_a = s \;\tt{ \omega}{}{244} \\
+    \nu &= s\, n^a \NDelta \overline{m}_a = s \;\tt{ \omega}{}{242} \\
+    \rho &= s\, m^a \Ndeltabar l_a = s \;\tt{ \omega}{}{314} \\
+    \mu &= s\, n^a \Ndelta \overline{m}_a = s \;\tt{ \omega}{}{243} \\
+    \tau &= s\, m^a \NDelta l_a = s \;\tt{ \omega}{}{312} \\
+    \pi &= s\, n^a \ND \overline{m}_a = s \;\tt{ \omega}{}{241} \\
+    \epsilon &= \frac{s}{2}\lera{n^a \ND l_a + m^a \ND \overline{m}_a} = \frac{s}{2}\lera{\tt{ \omega}{}{211}+ \tt{ \omega}{}{341}} \\
+    \gamma &= \frac{s}{2}\lera{n^a \NDelta l_a + m^a \NDelta \overline{m}_a} = \frac{s}{2}\lera{\tt{ \omega}{}{212}+ \tt{ \omega}{}{342}} \\
+    \alpha &= \frac{s}{2}\lera{n^a \Ndeltabar l_a + m^a \Ndeltabar \overline{m}_a} = \frac{s}{2}\lera{\tt{ \omega}{}{214}+ \tt{ \omega}{}{344}} \\
+    \beta &= \frac{s}{2}\lera{n^a \Ndelta l_a + m^a \Ndelta \overline{m}_a} = \frac{s}{2}\lera{\tt{ \omega}{}{213}+ \tt{ \omega}{}{343}}
+\end{align*}
+\tcblower
+\centering\textbf{My convention ($s=-1$)}\strut
+\begin{align*}
+    \kappa &= -m^a \ND l_a = -\tt{ \omega}{}{311} \\
+    \sigma &= -m^a \Ndelta l_a = -\tt{ \omega}{}{313} \\
+    \lambda &= -n^a \Ndeltabar \overline{m}_a = -\tt{ \omega}{}{244} \\
+    \nu &= -n^a \NDelta \overline{m}_a = -\tt{ \omega}{}{242} \\
+    \rho &= -m^a \Ndeltabar l_a = -\tt{ \omega}{}{314} \\
+    \mu &= -n^a \Ndelta \overline{m}_a = -\tt{ \omega}{}{243} \\
+    \tau &= -m^a \NDelta l_a = -\tt{ \omega}{}{312} \\
+    \pi &= -n^a \ND \overline{m}_a = -\tt{ \omega}{}{241} \\
+    \epsilon &= -\frac{1}{2}\lera{n^a \ND l_a + m^a \ND \overline{m}_a} = -\frac{1}{2}\lera{\tt{ \omega}{}{211}+ \tt{ \omega}{}{341}} \\
+    \gamma &= -\frac{1}{2}\lera{n^a \NDelta l_a + m^a \NDelta \overline{m}_a} = -\frac{1}{2}\lera{\tt{ \omega}{}{212}+ \tt{ \omega}{}{342}} \\
+    \alpha &= -\frac{1}{2}\lera{n^a \Ndeltabar l_a + m^a \Ndeltabar \overline{m}_a} = -\frac{1}{2}\lera{\tt{ \omega}{}{214}+ \tt{ \omega}{}{344}} \\
+    \beta &= -\frac{1}{2}\lera{n^a \Ndelta l_a + m^a \Ndelta \overline{m}_a} = -\frac{1}{2}\lera{\tt{ \omega}{}{213}+ \tt{ \omega}{}{343}}
+\end{align*}
+\end{tcolorbox}
+\textcolor{blue}{To Do: Check all the definitions and confirm that the expression in the first equality is indeed what we get in the second equality. Perhaps at least check half of it and trust the other half. }
+
+The Weyl scalars are given by,
+
+\begin{tcolorbox}[
+    colback=green!5,
+    colframe=black,
+    boxrule=0.8pt,
+    arc=2mm,
+    title={Weyl scalars},
+    enhanced,
+    breakable,
+    segmentation style={solid, line width=0.5pt}
+]
+\centering\textbf{General definitions}\strut
+\begin{align*}
+    \Psi_0 &= -sq \; C_{abcd} l^a m^b l^c m^d = -sq \; C_{1313} \\
+    \Psi_1 &= -sq \; C_{abcd} l^a n^b l^c m^d = -sq \; C_{1213} \\
+    \Psi_2 &= -sq \; C_{abcd} l^a m^b \overline{m}^c n^d = -sq \; C_{1342} \\
+    \Psi_3 &= -sq \; C_{abcd} l^a n^b \overline{m}^c n^d = -sq \; C_{1242} \\
+    \Psi_4 &= -sq \; C_{abcd} n^a \overline{m}^b n^c \overline{m}^d = -sq \; C_{2424}
+\end{align*}
+\tcblower
+\centering\textbf{My convention ($s=-1,\ q=+1,\ sq=-1$)}\strut
+\begin{align*}
+    \Psi_0 &= C_{abcd} l^a m^b l^c m^d = C_{1313} \\
+    \Psi_1 &= C_{abcd} l^a n^b l^c m^d = C_{1213} \\
+    \Psi_2 &= C_{abcd} l^a m^b \overline{m}^c n^d = C_{1342} \\
+    \Psi_3 &= C_{abcd} l^a n^b \overline{m}^c n^d = C_{1242} \\
+    \Psi_4 &= C_{abcd} n^a \overline{m}^b n^c \overline{m}^d = C_{2424}
+\end{align*}
+\end{tcolorbox}
+
+The Ricci scalars are given by,
+
+\begin{tcolorbox}[
+    colback=green!5,
+    colframe=black,
+    boxrule=0.8pt,
+    arc=2mm,
+    title={Ricci scalars},
+    enhanced,
+    breakable,
+    segmentation style={solid, line width=0.5pt}
+]
+\centering\textbf{General definitions}\strut
+\begin{align*}
+    \Phi_{00} &= \frac{q}{2} \tt{R}{}{ab} l^a l^b = \frac{q}{2} \tt{R}{}{11} \\
+    \Phi_{01} &= \frac{q}{2} \tt{R}{}{ab} l^a m^b = \frac{q}{2} \tt{R}{}{13} \\
+    \Phi_{02} &= \frac{q}{2} \tt{R}{}{ab} m^a m^b = \frac{q}{2} \tt{R}{}{33} \\
+    \Phi_{10} &= \Phi_{01}^* \\
+    \Phi_{11} &= \frac{q}{4} \tt{R}{}{ab} \lera{ l^a n^b+ m^a \overline{m}^b} = \frac{q}{4} \lera{ R_{12}+ R_{34}} \\
+    \Phi_{12} &= \frac{q}{2} \tt{R}{}{ab} n^a m^b = \frac{q}{2} \tt{R}{}{23} \\
+    \Phi_{20} &= \Phi_{02}^*\\
+    \Phi_{21} &= \Phi_{12}^* \\
+    \Phi_{22} &= \frac{q}{2} \tt{R}{}{ab} n^a n^b = \frac{q}{2} \tt{R}{}{22} \\
+    \Lambda &= \frac{-sq}{24} R
+\end{align*}
+\tcblower
+\centering\textbf{My convention ($s=-1,\ q=+1,\ sq=-1$)}\strut
+\begin{align*}
+    \Phi_{00} &= \frac{1}{2} \tt{R}{}{ab} l^a l^b = \frac{1}{2} \tt{R}{}{11} \\
+    \Phi_{01} &= \frac{1}{2} \tt{R}{}{ab} l^a m^b = \frac{1}{2} \tt{R}{}{13} \\
+    \Phi_{02} &= \frac{1}{2} \tt{R}{}{ab} m^a m^b = \frac{1}{2} \tt{R}{}{33} \\
+    \Phi_{10} &= \Phi_{01}^* \\
+    \Phi_{11} &= \frac{1}{4} \tt{R}{}{ab} \lera{ l^a n^b+ m^a \overline{m}^b} = \frac{1}{4} \lera{ R_{12}+ R_{34}} \\
+    \Phi_{12} &= \frac{1}{2} \tt{R}{}{ab} n^a m^b = \frac{1}{2} \tt{R}{}{23} \\
+    \Phi_{20} &= \Phi_{02}^*\\
+    \Phi_{21} &= \Phi_{12}^* \\
+    \Phi_{22} &= \frac{1}{2} \tt{R}{}{ab} n^a n^b = \frac{1}{2} \tt{R}{}{22} \\
+    \Lambda &= \frac{1}{24} R
+\end{align*}
+\end{tcolorbox}
+
+Interestingly, we can show that the Ricci equations remain the same in form no matter which convention we take.
+
+First of all, the Ricci identity $[\nabla_a, \nabla_b] v^m = q \tt{R}{m}{nab} \tt{v}{n}{}$ actually shows two different ways the Riemann tensor is defined, based on the value of $q$. If $\omega$ is a 1-form, and $X, Y, Z$ are vector fields, then,
+\begin{align*}
+    R \lera{\omega, Z, X, Y} = q\, \omega \lera{ \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{[X,Y]} Z}
+\end{align*}
+
+Now, a glance at the proof of \eqref{dummy16} tells us that the Ricci identities can be schematically expressed as follows,
+
+\begin{align*}
+    R_{\alpha\beta\gamma\delta} &= q\, \partial \omega + q\, \eta\, \omega^2
+\intertext{$R_{\alpha\beta\gamma\delta}$ in the left hand side can be schematically expressed in terms of the Weyl tensor as,}
+    C_{\alpha\beta\gamma\delta} + \eta R_{\alpha\beta} + \eta^2 R &= q\, \partial \omega + q\, \eta\, \omega^2 \\
+    -sq \Psi + s \eta_0 q \Phi + \eta_0^2 \lera{-sq\Lambda} &= q\, \partial \lera{s\kappa} + q s \eta_0 \kappa^2
+\intertext{where $\kappa$ generically represents all spin coefficients.}
+    -\Psi + \eta_0 \Phi - \eta_0^2 \Lambda &= \partial \kappa + \eta_0 \kappa^2
+\end{align*}
+
+In the penultimate line, we see that each of the terms has an $ sq $ multiplying it, and so we removed the $sq$ from each term. This shows us that whatever the final forms of the Ricci equations are, they are independent of $s$ and $q$.
+ 
+
+  
+The Ricci identities are given by,
+
+\begin{tcolorbox}[
+    colback=green!5,
+    colframe=black,
+    boxrule=0.8pt,
+    arc=2mm,
+    title={Ricci identities},
+    enhanced,
+    breakable,
+    segmentation style={solid, line width=0.5pt},
+    left=2mm, right=2mm,
+    fontupper=\small
+]
+\vspace*{-\baselineskip}
+\begin{align*}
+    \ND\rho - \Ndeltabar\kappa &= (\rho^2 + \sigma\sigma^*) + \rho(\epsilon+\epsilon^*) - \kappa^*\tau - \kappa(3\alpha+\beta^*-\pi) + \Phi_{00}, \numberthis \label{dummy25} \\
+    \ND\sigma - \Ndelta\kappa &= \sigma(\rho+\rho^*+3\epsilon-\epsilon^*) - \kappa(\tau-\pi^*+\alpha^*+3\beta) + \Psi_0, \numberthis \label{dummy26} \\
+    \ND\tau - \NDelta\kappa &= \rho(\tau+\pi^*) + \sigma(\tau^*+\pi) + \tau(\epsilon-\epsilon^*) - \kappa(3\gamma+\gamma^*) + \Psi_1 + \Phi_{01}, \numberthis \label{dummy27} \\
+    \ND\alpha - \Ndeltabar\epsilon &= \alpha(\rho+\epsilon^*-2\epsilon) + \beta\sigma^* - \beta^*\epsilon - \kappa\lambda - \kappa^*\gamma + \pi(\epsilon+\rho) + \Phi_{10}, \numberthis \label{dummy28} \\
+    \ND\beta - \Ndelta\epsilon &= \sigma(\alpha+\pi) + \beta(\rho^*-\epsilon^*) - \kappa(\mu+\gamma) - \epsilon(\alpha^*-\pi^*) + \Psi_1, \numberthis \label{dummy29} \\
+    \ND\gamma - \NDelta\epsilon &= \alpha(\tau+\pi^*) + \beta(\tau^*+\pi) - \gamma(\epsilon+\epsilon^*) - \epsilon(\gamma+\gamma^*) \\
+    &\quad + \tau\pi - \nu\kappa + \Psi_2 + \Phi_{11} - \Lambda, \numberthis \label{dummy30} \\
+    \ND\lambda - \Ndeltabar\pi &= (\rho\lambda + \sigma^*\mu) + \pi(\pi+\alpha-\beta^*) - \nu\kappa^* - \lambda(3\epsilon-\epsilon^*) + \Phi_{20}, \numberthis \label{dummy31} \\
+    \ND\mu - \Ndelta\pi &= (\rho^*\mu + \sigma\lambda) + \pi(\pi^*-\alpha^*+\beta) - \mu(\epsilon+\epsilon^*) - \nu\kappa + \Psi_2 + 2 \Lambda, \numberthis \label{dummy32} \\
+    \ND\nu - \NDelta\pi &= \mu(\pi+\tau^*) + \lambda(\pi^*+\tau) + \pi(\gamma-\gamma^*) - \nu(3\epsilon+\epsilon^*) + \Psi_3 + \Phi_{21}, \numberthis \label{dummy33} \\
+    \NDelta\lambda - \Ndeltabar\nu &= -\lambda(\mu+\mu^*+3\gamma-\gamma^*) + \nu(3\alpha+\beta^*+\pi-\tau^*) - \Psi_4, \numberthis \label{dummy34} \\
+    \Ndelta\rho - \Ndeltabar\sigma &= \rho(\alpha^*+\beta) - \sigma(3\alpha-\beta^*) + \tau(\rho-\rho^*) + \kappa(\mu-\mu^*) - \Psi_1 + \Phi_{01}, \numberthis \label{dummy35} \\
+    \Ndelta\alpha - \Ndeltabar\beta &= (\mu\rho - \lambda\sigma) + \alpha\alpha^* + \beta\beta^* - 2\alpha\beta \\
+    &\quad + \gamma(\rho-\rho^*) + \epsilon(\mu-\mu^*) - \Psi_2 + \Phi_{11} + \Lambda, \numberthis \label{dummy36} \\
+    \Ndelta\lambda - \Ndeltabar\mu &= \nu(\rho-\rho^*) + \pi(\mu-\mu^*) + \mu(\alpha+\beta^*) + \lambda(\alpha^*-3\beta) - \Psi_3 + \Phi_{21}, \numberthis \label{dummy37} \\
+    \Ndelta\nu - \NDelta\mu &= (\mu^2 + \lambda\lambda^*) + \mu(\gamma+\gamma^*) - \nu^*\pi + \nu(\tau-3\beta-\alpha^*) + \Phi_{22}, \numberthis \label{dummy38} \\
+    \Ndelta\gamma - \NDelta\beta &= \gamma(\tau-\alpha^*-\beta) + \mu\tau - \sigma\nu - \epsilon\nu^* - \beta(\gamma-\gamma^*-\mu) + \alpha\lambda^* + \Phi_{12}, \numberthis \label{dummy39} \\
+    \Ndelta\tau - \NDelta\sigma &= (\mu\sigma + \lambda^*\rho) + \tau(\tau+\beta-\alpha^*) - \sigma(3\gamma-\gamma^*) - \kappa\nu^* + \Phi_{02}, \numberthis \label{dummy40} \\
+    \NDelta\rho - \Ndeltabar\tau &= -(\rho\mu^* + \sigma\lambda) + \tau(\beta^*-\alpha-\tau^*) + \rho(\gamma+\gamma^*) + \nu\kappa - \Psi_2 - 2 \Lambda, \numberthis \label{dummy41} \\
+    \NDelta\alpha - \Ndeltabar\gamma &= \nu(\rho+\epsilon) - \lambda(\tau+\beta) + \alpha(\gamma^*-\mu^*) + \gamma(\beta^*-\tau^*) - \Psi_3. \numberthis \label{dummy42}
+\end{align*}
+\end{tcolorbox}
