@@ -4,7 +4,11 @@
 
 
 %tensor
-\renewcommand{\tt}[3]{#1^{#2}_{\phantom{#2}#3}}
+% old definition (phantom spacing; an empty slot pushed the other index too far)
+% \renewcommand{\tt}[3]{#1^{#2}_{\phantom{#2}#3}}
+% \tt{A}{up}{down}: textbook staggering A^{up}{}_{down}; an empty slot is simply left out,
+% so \tt{E}{}{\mu} is a plain E_\mu. Needs etoolbox (\ifblank).
+\renewcommand{\tt}[3]{\ifblank{#2}{{#1}_{#3}}{\ifblank{#3}{{#1}^{#2}}{{#1}^{#2}{}_{#3}}}}
 
 % command for a tensor with down up index, and down up down index structure
 \newcommand{\du}[3]{#1_{#2}{}^{#3}}

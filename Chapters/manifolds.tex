@@ -595,7 +595,7 @@ Now,
 
 
 
-At a point p in a d-dimensional manifold M, a special class of tensors is very important and deserves a separate section of discussion. They are the totally antisymmetric (0,n)-tensors. To define them properly, let me first define an operator called the ``Antisymmetrization Operator''. For a (0,n)-tensor T at a point p in the manifold, and for a set of n linearly independent vectors $ \{ \overset{1}{X}, \overset{2}{X},...,\overset{n}{X}\}$ the action of the antisymmetrization operator $ \hat{A}$ on the tensor T is defined as,
+At a point p in a d-dimensional manifold M, a special class of tensors is very important and deserves a separate section of discussion. They are the totally antisymmetric (0,n)-tensors. To define them properly, let us first define an operator called the ``Antisymmetrization Operator''. For a (0,n)-tensor T at a point p in the manifold, and for a set of n linearly independent vectors $ \{ \overset{1}{X}, \overset{2}{X},...,\overset{n}{X}\}$ the action of the antisymmetrization operator $ \hat{A}$ on the tensor T is defined as,
 
 \begin{align*}
     \hat{A}(T)\lera{\overset{1}{X}, \overset{2}{X},...,\overset{n}{X}} &= \frac{1}{n!} \sum_{ \pi} \delta_\pi \; T \lera{\overset{ \pi(1)}{X}, \overset{\pi(2)}{X},...,\overset{\pi(n)}{X}} \\
@@ -681,7 +681,7 @@ For two 1-forms $ \omega$ and $ \sigma$ we know from the definition of the wedge
      \sigma \wedge \omega &= \lera{ -1}^{pq} \omega \wedge \sigma \numberthis \label{gradedcommutation} \\
 \end{align*}
 
-To see this, let's write the forms in a basis. So, $ \omega = \frac{1}{p!} \omega_{a...b}  \tt{E}{a}{} \wedge ... \wedge \tt{E}{b}{}$ and $ \sigma = \frac{1}{q!} \sigma_{c...d}  \tt{E}{c}{} \wedge ... \wedge \tt{E}{d}{} $. Now, $ \sigma \wedge \omega = \frac{1}{p! q! } \tt{ \sigma}{}{a...b} \tt{ \omega}{}{c...d} \tt{E}{a}{} \wedge...\wedge \tt{E}{b}{} \wedge \tt{E}{c}{} \wedge ... \wedge \tt{E}{d}{}$. To go to $ \omega \wedge \sigma$, the trick is to take the basis vectors from the second set $ E^{c},...,E^{d}$ one by one and take them p steps leftward. Each time I do this, I get a $ \lera{-1}^p$, and I have to do this for q members of the second set, so all in all, I have $ \lera{-1}^{pq}$. And in the end, the basis vectors will look like, $  \lera{ -1}^{pq}\tt{E}{c}{} \wedge...\wedge \tt{E}{d}{} \wedge \tt{E}{a}{} \wedge ... \wedge \tt{E}{b}{}$. So, 
+To see this, let's write the forms in a basis. So, $ \omega = \frac{1}{p!} \omega_{a...b}  \tt{E}{a}{} \wedge ... \wedge \tt{E}{b}{}$ and $ \sigma = \frac{1}{q!} \sigma_{c...d}  \tt{E}{c}{} \wedge ... \wedge \tt{E}{d}{} $. Now, $ \sigma \wedge \omega = \frac{1}{p! q! } \tt{ \sigma}{}{a...b} \tt{ \omega}{}{c...d} \tt{E}{a}{} \wedge...\wedge \tt{E}{b}{} \wedge \tt{E}{c}{} \wedge ... \wedge \tt{E}{d}{}$. To go to $ \omega \wedge \sigma$, the trick is to take the basis vectors from the second set $ E^{c},...,E^{d}$ one by one and take them p steps leftward. Each time we do this, we get a $ \lera{-1}^p$, and we have to do this for q members of the second set, so all in all, we have $ \lera{-1}^{pq}$. And in the end, the basis vectors will look like, $  \lera{ -1}^{pq}\tt{E}{c}{} \wedge...\wedge \tt{E}{d}{} \wedge \tt{E}{a}{} \wedge ... \wedge \tt{E}{b}{}$. So, 
 
 \begin{align*}
     \sigma \wedge \omega &=  \frac{1}{p! q! } \tt{ \sigma}{}{a...b} \tt{ \omega}{}{c...d} \tt{E}{a}{} \wedge...\wedge \tt{E}{b}{} \wedge \tt{E}{c}{} \wedge ... \wedge \tt{E}{d}{}\\
@@ -712,7 +712,7 @@ To see this, let's write the forms in a basis. So, $ \omega = \frac{1}{p!} \omeg
 
 \subsection{Exterior Derivative}
 
-I will define this using coordinate basis. For derivatives, we need n-form fields as we can not do a derivation to a quantity which is defined at a point p. So we will work in a chart $ \lera{U,x}$. The exterior derivative of a 0-form, i.e. a function f is defined as, $ df := \partial_a f dx^a $. Notice that the exterior derivative of a zero form gives a 1-form. This is a general feature of exterior derivatives as we will see below that the exterior derivative of a p-form is a $ \lera{p+1}$-form. Now, given how a function's exterior derivative is taken, we define the exterior derivative of a p-form $ A = \frac{1}{p!} \tt{A}{}{a_1 ...a_p} dx^{a_1} \wedge ... \wedge dx^{a_p}$ to be, 
+We will define this using coordinate basis. For derivatives, we need n-form fields as we can not do a derivation to a quantity which is defined at a point p. So we will work in a chart $ \lera{U,x}$. The exterior derivative of a 0-form, i.e. a function f is defined as, $ df := \partial_a f dx^a $. Notice that the exterior derivative of a zero form gives a 1-form. This is a general feature of exterior derivatives as we will see below that the exterior derivative of a p-form is a $ \lera{p+1}$-form. Now, given how a function's exterior derivative is taken, we define the exterior derivative of a p-form $ A = \frac{1}{p!} \tt{A}{}{a_1 ...a_p} dx^{a_1} \wedge ... \wedge dx^{a_p}$ to be, 
 
 \begin{align*}
     dA := \frac{1}{p!} d(A_{a_1...a_p}) \wedge \tt{dx}{a_1}{} \wedge ...\wedge \tt{dx}{a_p}{} \numberthis \label{exterior_derivative_defined} \\
@@ -752,7 +752,7 @@ We reiterate here that the RHS of \cref{exterior_derivative_defined} is a tensor
 
 
 \section{Integration on a Manifold}
-The following is very rough, sketchy material. I was trying to do this and spent an awful lot of time without understanding much. Right now I am just keeping my stuff here and later on I will actually flesh it out.
+The following is very rough, sketchy material. We were trying to do this and spent an awful lot of time without understanding much. Right now we are just keeping our stuff here and later on we will actually flesh it out.
 
 
 
@@ -780,7 +780,7 @@ The following is very rough, sketchy material. I was trying to do this and spent
 
 \subsection{Orientation and Volume Form}
 
-I will, for the time being, use $ \eta$ for volume forms.
+We will, for the time being, use $ \eta$ for volume forms.
 
 $ \varepsilon$ will indicate Levi-Civita symbol.
 
@@ -821,7 +821,7 @@ Again, supply $ \longrightarrow$
     & \nabla_m \tt{\ol{M}{\eta}}{a \ldots b}{} = 0 = \nabla_m \tt{\ol{M}{\eta}}{}{a \ldots b} \qquad \lera{ \text{show}} \\
 \end{align*}
 
-Say I have a vector $ \tt{X}{a}{}$.
+Say we have a vector $ \tt{X}{a}{}$.
 
 Define an $ \lera{ n-1}$-form $ \alpha$ by,
 
@@ -854,7 +854,83 @@ Stokes $ \implies$
 
 Here $ \bar{\alpha}$ = the $ \lera{ n-1}$-form $ \alpha$ restricted to act only on vectors $ X \in \mathcal{T} $.
 
-Now, let me take the following Gaussian Normal coordinates.
+Now, let us take the following Gaussian Normal coordinates.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -867,26 +943,45 @@ Now, let me take the following Gaussian Normal coordinates.
 
 \section{Non-coordinate Basis and Tetrad Formalism}
 
-For non-coordinate basis, I will use Greek indices and for coordinate basis I will use Latin indices. Let us first define the non-coordinate bases. At any point p in the manifold, we can always find a set of four vectors $ \{ E_{\mu}\}$ that follow the relation, 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Algebra of Tetrads}
+
+For non-coordinate basis, we will use Greek indices and for coordinate basis we will use Latin indices. Let us first define the non-coordinate bases. At any point $ p $ in the manifold, we can always find a set of four vectors $ \{ E_{\mu}\}$ that follow the relation, 
 
 \begin{align*}
     g \lera{ \tt{E}{}{ \mu}, \tt{E}{}{ \nu}} &= \tt{ \eta}{}{ \mu \nu } \numberthis \label{tetrad}
 \end{align*}
 
-It is not necessary that the inner product equals $ \tt{ \eta}{}{ \mu \nu}$. However, we will make this choice in the following discussion. 
+We also consider the set of four covectors $ \{ \tt{E}{ \mu}{}\}$ that are dual to $ \{ \tt{E}{}{ \mu}\} $, i.e. $ \tt{E}{ \mu}{} \lera{ \tt{E}{}{ \nu}}= \delta^ { \mu}_{ \nu}$.
+
+It is not necessary for the inner product to equal $ \tt{ \eta}{}{ \mu \nu}$. However, we will make this choice in the following discussion. 
 
 Since $ \tt{E}{ \mu}{}$ is a covector, it can be expanded in terms of the coordinate basis, 
 \begin{align*}
     \tt{E}{ \mu}{} &= \tt{E}{ \mu} {a} dx^ {a} \numberthis \label{dummy3}
 \end{align*}
 
-Now, E can be thought of as a matrix. Our convention is as usual, upper index is for row, lower index is for column. And, for any matrix A, $ \tt{ \lera{A^{-1}}}{i}{j}$ is denoted by $A_j^{\;\;i}$. Based on this, $ dx^a$ can be expanded as, 
+Now, E can be thought of as a matrix. Our convention is as usual - upper index is for row, lower index is for column. And for any matrix A, $ \tt{ \lera{A^{-1}}}{i}{j}$ is denoted by $A_j^{\;\;i}$. Thinking of \cref{dummy3} as a matrix equation, we can easily convince ourselves that $ dx^a$ can be expanded as, 
 
 \begin{align*}
     dx^{a} &= E_{ \mu}^{\;\;a} \tt{E}{ \mu}{} \numberthis \label{dummy4}
 \end{align*}
 
-Now, the non-coordinate basis vectors $ \tt{E}{}{ \mu}$ are dual to $ \tt{E}{ \mu}{}$, that is, $ \tt{E}{ \mu}{} \lera{ \tt{E}{}{ \nu}}= \kron{ \mu}{ \nu}$. The basis vectors $ \tt{E}{}{ \mu}$ can also be expanded in terms of the coordinate basis vectors $ \partial_a$, as, $\tt{E}{}{ \mu}= F_{ \mu}^{ \;\; a} \partial_a $. The nice thing is that F is nothing but E! Let me show that.
+ The basis vectors $ \{\tt{E}{}{ \mu}\}$ can also be expanded in terms of the coordinate basis vectors $ \{\partial_a\}$, as, $\tt{E}{}{ \mu}= F_{ \mu}^{ \;\; a} \partial_a $. The nice thing is that the matrix F is nothing but the matrix E. Let us show that.
+
 
 \begin{align*}
     &\tt{E}{ \mu}{} \lera{ \tt{E}{}{ \nu}} = \kron{ \mu}{ \nu} \\
@@ -894,7 +989,7 @@ Now, the non-coordinate basis vectors $ \tt{E}{}{ \mu}$ are dual to $ \tt{E}{ \m
     & \tt{E}{ \mu}{a } F_{ \nu}^{\;\;b} dx^a \lera{ \partial_b} = \kron{ \mu}{ \nu} \\
     & \tt{E}{ \mu}{a } F_{ \nu}^{\;\;b} \kron{a}{b} = \kron{ \mu}{ \nu} \\
     &  \tt{E}{ \mu}{a } F_{ \nu}^{\;\;a}  = \kron{ \mu}{ \nu} \\
-    & \tt{E}{ \mu}{ a} \tt{ \lera{F^{-1}}}{a}{ \nu}= \kron{ \mu}{ \nu} \\
+    & \tt{E}{ \mu}{ a} \tt{(F^{-1})}{a}{ \nu}= \kron{ \mu}{ \nu} \\
 \end{align*}
 
 This simply means, $ F^{-1} = E^{-1}$ or, $ F=E$. And,
@@ -908,7 +1003,7 @@ It is now easy to see how $ \partial_a $ is expressed as a linear combination of
 \begin{align*}
     &\tt{E}{ }{ \mu} = E_\mu{}^a \partial_a \\
     & \tt{E}{}{ \mu} \tt{E}{ \mu}{b} = \tt{E}{ \mu}{b} E_ \mu {}^a \partial_a \\
-    & \tt{E}{ \mu}{b} \tt{E}{}{ \mu} = \kron{a}{b} \partial_a \\
+    & \tt{E}{ \mu}{b} \tt{E}{}{ \mu} = \kron{a}{b} \partial_a \qquad \lera{\text{Since, } E^{\mu}{}_{b} E_{\mu}{}^a= E^{\mu}{}_b (E^{-1})^a{}_{\mu} = \delta^a_b} \\
     & \partial_b = \tt{E}{ \mu}{b} \tt{E}{}{ \mu} \\
     & \partial_a = \tt{E}{ \mu}{a} \tt{E}{}{ \mu} \numberthis \label{dummy6}
 \end{align*}
@@ -937,8 +1032,9 @@ To summarize, we have the following rules,
          dx^a &=  E_ \mu {}^a \tt{E}{ \mu}{} \\
     \end{align*}
 
-    \item We always put the Greek index closer to the letter E and the Latin index further from the letter E. 
+    \item We always put the Greek index closer to the letter E and the Latin index farther from it. That is, the tetrad index hugs the letter E. We call this the ``Tetrad-hugging'' convention. If we were to use the other convention, where Latin indices are for tetrads and Greek indices are for spacetime, the Latin indices would hug the letter E. 
 \end{itemize}
+
 
 
 \end{tcolorbox}
@@ -953,36 +1049,12 @@ The following summarizes the key identities involving $ \tt{E}{ \mu}{a}$ and $ E
 (2) From the fact that $dx^a$ and $\partial_b$ are dual to each other, we have, $ dx^a\lera{\partial_b} = \kron{a}{b} 
 	\Rightarrow\;  \du{E}{\mu}{a} \tt{E}{\mu}{b} = \kron{a}{b}$.
 
-(3) From \cref{tetrad} we have, $ \tt{g}{}{ab} E_\mu{}^a E_\nu{}^b = \tt{ \eta}{}{ \mu \nu}$. 
-
-(4) $\eta_{\mu\nu} \tt{E}{\mu}{a} \tt{E}{\nu}{b}  = g_{ab}$. The proof is as follows,
- \begin{align*}
-	& g\lera{\partial_a, \partial_b} = g_{ab} \\
-	\Rightarrow\; & g\lera{\tt{E}{\mu}{a} \tt{E}{}{\mu}, \tt{E}{\nu}{b} \tt{E}{}{\nu}} = g_{ab} \\
-	\Rightarrow\; & \tt{E}{\mu}{a} \tt{E}{\nu}{b}\, g\lera{\tt{E}{}{\mu}, \tt{E}{}{\nu}} = g_{ab} \\
-	\Rightarrow\; & \tt{E}{\mu}{a} \tt{E}{\nu}{b} \eta_{\mu\nu} = g_{ab}
-\end{align*}
-
-Now, consider the inverse metric, $\tilde{g}$. We know that, $\tilde{g}\lera{dx^a, dx^b} = g^{ab}$; where $g^{ab}$ is just the inverse of the matrix $g_{ab}$. Since $\tilde{g}$ is the inverse metric, we necessarily have $\tilde{g}^{\mu\nu} = \eta^{\mu\nu}$.
-
-(5) $ \eta^{\mu\nu}\du{E}{\mu}{a} \du{E}{\nu}{b}  = g^{ab} $. The proof proceeds as follows,
-\begin{align*}
-	& \tilde{g}\lera{dx^a, dx^b} = g^{ab} \\
-	\Rightarrow\; & \tilde{g}\lera{\du{E}{\mu}{a} \tt{E}{\mu}{}, \du{E}{\nu}{b} \tt{E}{\nu}{}} = g^{ab} \\
-	\Rightarrow\; & \du{E}{\mu}{a} \du{E}{\nu}{b} \tilde{g}^{\mu\nu} = g^{ab} \\
-	\Rightarrow\; & \du{E}{\mu}{a} \du{E}{\nu}{b} \eta^{\mu\nu} = g^{ab}
-\end{align*}
-
-(6) $g^{ab} \tt{E}{\mu}{a} \tt{E}{\nu}{b}  = \eta^{\mu\nu}$.  The proof proceeds as follows,
-\begin{align*}
-	& \tilde{g}\lera{\tt{E}{\mu}{}, \tt{E}{\nu}{}} = \eta^{\mu\nu} \\
-	\Rightarrow\; & \tilde{g}\lera{\tt{E}{\mu}{a} dx^a, \tt{E}{\nu}{b} dx^b} = \eta^{\mu\nu} \\
-	\Rightarrow\; & \tt{E}{\mu}{a} \tt{E}{\nu}{b} g^{ab} = \eta^{\mu\nu}
-\end{align*}
 
 
 
-We define $E^{\mu a}$ or $E_{\mu a}$ by the usual index raising and lowering using $ \tt{g}{}{mn}$. That is, $E^{\mu a} = g^{ab} \tt{E}{\mu}{b} $ and $ \tt{E}{}{ \mu a} = \tt{g}{}{ab} E_\mu{}^b$ etc. On the other hand, we can use $\eta_{\mu\nu}$ to raise and lower tetrad indices. For example, $\eta_{\mu\nu} \tt{E}{\nu}{a} = E_{\mu a}$ etc. This needs proofs, as we want the two notions of $ E_{ \mu a}$ (for example) to match.
+\subsubsection{Index Raising and Lowering}
+
+We define $E^{\mu a}$ or $E_{\mu a}$ by the usual index raising and lowering using $ \tt{g}{}{mn}$. That is, $E^{\mu a} = g^{ab} \tt{E}{\mu}{b} $ and $ \tt{E}{}{ \mu a} = \tt{g}{}{ab} E_\mu{}^b$ etc. On the other hand, we can use $\eta_{\mu\nu}$ to raise and lower tetrad indices. For example, $\eta_{\mu\nu} \tt{E}{\nu}{a} = E_{\mu a}$ etc. Of course, we want the two notions of index raising and lowering to match. Let's show at first that they match for $ \tt{E}{ }{ \mu a}$.
 
 \begin{align*}
 	E_{\mu a} &= g_{ab} \du{E}{\mu}{b} \\
@@ -992,7 +1064,8 @@ We define $E^{\mu a}$ or $E_{\mu a}$ by the usual index raising and lowering usi
 	&= \eta_{\alpha\mu} \tt{E}{\alpha}{a} \\
 	\Rightarrow E_{\mu a}&= \eta_{\mu\alpha} \tt{E}{\alpha}{a}
 \end{align*}
-And,
+
+Next we do the same for $ \tt{E}{ \mu a }{}$.
 
 \begin{align*}
 	E^{\mu a} &= g^{ba} \tt{E}{\mu}{b} \\
@@ -1006,10 +1079,11 @@ And,
 
 
 
+\subsubsection{Tensor Components Taken in Coordinate and Tetrad Basis}
 
 
 
-It is nice to see how handy the tensor index gymnastics can be. It is almost like magic. I can go back and forth between a tensor with its component(s) taken in the coordinate basis or the frame basis. For example, say I have a (2,0) tensor $\tt{A}{}{}$. Then, $ \tt{A}{ \mu m}{}= \tt{A}{nm}{} \tt{E}{\mu}{n}$ , $\tt{A}{m \mu}{}= \tt{A}{ \alpha \mu}{} E_\alpha{}^m$ etc. We can easily show these two, and we hope this is enough to convince a normal person about the general validity of this method. 
+It is nice to see how handy the tensor index gymnastics can be. We can go back and forth between a tensor with its component(s) taken in the coordinate basis or the frame basis. For example, say we have a (2,0) tensor $\tt{A}{}{}$. Then, $ \tt{A}{ \mu m}{}= \tt{A}{nm}{} \tt{E}{\mu}{n}$ , $\tt{A}{m \mu}{}= \tt{A}{ \alpha \mu}{} E_\alpha{}^m$ etc. We can easily show these two, and we hope this is enough to convince a normal person about the general validity of this method. 
 
 \begin{align*}
     \tt{A}{\mu m }{} &= A \lera{E^\mu, dx^m} \\
@@ -1028,19 +1102,51 @@ and, for the second equality,
 
 
 
+Since the metric is also a tensor, its components can also be taken back and forth between the two bases. I will quote here four cases that are worth internalizing. 
+
+
+(1) From \cref{tetrad} we have, $ \tt{g}{}{ab} E_\mu{}^a E_\nu{}^b = \tt{ \eta}{}{ \mu \nu}$. 
+
+(2) $\eta_{\mu\nu} \tt{E}{\mu}{a} \tt{E}{\nu}{b}  = g_{ab}$. 
+
+Now, consider the inverse metric $\tilde{g}$ which is a (2,0)-tensor defined as, $\tilde{g}\lera{dx^a, dx^b} = g^{ab}$; where $g^{ab}$ is just the inverse of the matrix $g_{ab}$. When we take the components of the inverse metric in the tetrad basis we get $\tilde{g}^{\mu\nu} = \eta^{\mu\nu}$.
+
+(3) $g^{ab} \tt{E}{\mu}{a} \tt{E}{\nu}{b}  = \eta^{\mu\nu}$.  
+
+(4) $ \eta^{\mu\nu}\du{E}{\mu}{a} \du{E}{\nu}{b}  = g^{ab} $. 
 
 
 
 
 \subsection{Connection 1-form and Ricci Rotation Coefficient}
 
-Since $ \tt{E}{}{ \mu}$ is a field (at least in a chart U), I can take the covariant derivative of it with respect to the basis vector fields of that chart. The result will have to be another vector field and can be expanded in terms of $ \{ \tt{E}{}{ \mu}\}$.
+\subsubsection{Connection 1-form}
+
+
+
+
+
+Since $ \tt{E}{}{ \mu}$ is a field in a chart U, we can take the covariant derivative of it with respect to the basis vector fields of that chart. The result will have to be another vector field and can be expanded in terms of $ \{ \tt{E}{}{ \mu}\}$.
 
 \begin{align*}
     &\cov{ \tt{E}{}{ \mu}}{ \partial_a} = \tt{ \omega}{ \nu}{ \mu a} \tt{E}{}{ \nu} \numberthis \label{dummy7}
 \end{align*}
 
-We can show that although $ \tt{\omega}{\nu}{\mu a}$ is a 1-form in the index a, it is not a tensor in the indices $ \mu$ and $ \nu$. First, notice that the definition of $ \tt{\omega}{\nu}{\mu a}$ can be given as, $ \tt{\omega}{\nu}{\mu a}=\tt{E}{ \nu}{} \lera{ \cov{ \tt{E}{}{ \mu}}{ \partial_a}}$. Now, say I change the chart, but not the frame $ \{ \tt{E}{}{ \mu}\}$. So,
+While \cref{dummy7} defines the functions $ \tt{ \omega}{ \mu}{ \nu a}$ as $ \cov{ \tt{E}{}{ \mu}}{ \partial_a} = \tt{ \omega}{ \nu}{ \mu a} \tt{E}{}{ \nu}$, we will show below that, $ \cov{ \tt{E}{\mu}{}}{ \partial_a} = -\tt{ \omega}{ \mu}{ \nu a} \tt{E}{\nu}{} $. First we assume that $ \cov{ \tt{E}{\mu}{}}{ \partial_a} = \tt{ \Omega}{ \mu}{ \nu a} \tt{E}{\nu}{}$. We need to show that, $ \tt{ \Omega}{ \mu}{ \nu a} =- \tt{ \omega}{ \mu}{ \nu a}$. 
+
+
+\begin{align*}
+	& \nabla_{\partial_a}\lera{\tt{E}{\mu}{}\lera{\tt{E}{}{\nu}}} = \lera{\cov{\tt{E}{\mu}{}}{\partial_a}}\lera{\tt{E}{}{\nu}} + \tt{E}{\mu}{}\lera{\cov{\tt{E}{}{\nu}}{\partial_a}} \\
+	\Rightarrow\; & \nabla_{\partial_a}  \lera{ \kron{ \mu}{ \nu}}= \tt{\Omega}{\mu}{\rho a} \tt{E}{\rho}{}\lera{\tt{E}{}{\nu}} + \tt{E}{\mu}{}\lera{\tt{\omega}{\rho}{\nu a} \tt{E}{}{\rho}} \\
+	\Rightarrow\; & 0 = \tt{\Omega}{\mu}{\rho a} \kron{\rho}{\nu} + \tt{\omega}{\rho}{\nu a} \kron{\mu}{\rho} \\
+	\Rightarrow\; & 0 = \tt{\Omega}{\mu}{\nu a}  + \tt{\omega}{\mu}{\nu a} \\
+	\Rightarrow\; & \tt{\Omega}{\mu}{\nu a} = - \tt{\omega}{\mu}{\nu a}
+\end{align*}
+
+
+
+
+Although $ \tt{\omega}{\nu}{\mu a}$ is a 1-form in the index $a$, it is not a Lorentz tensor in the indices $ \mu$ and $ \nu$. To show that it is a 1-form in the index $ a$ notice that the definition of $ \tt{\omega}{\nu}{\mu a}$ can be given as, $ \tt{\omega}{\nu}{\mu a}=\tt{E}{ \nu}{} \lera{ \cov{ \tt{E}{}{ \mu}}{ \partial_a}}$. If we change the chart but not the frame $ \{ \tt{E}{}{ \mu}\}$, then,
 
 \begin{align*}
     \tt{\omega}{\nu}{\mu a'} =& \tt{E}{ \nu}{} \lera{ \cov{ \tt{E}{}{ \mu}}{ \partial'_a}}\\
@@ -1050,7 +1156,7 @@ We can show that although $ \tt{\omega}{\nu}{\mu a}$ is a 1-form in the index a,
     =& \pp{ x^m}{x'^a} \tt{\omega}{\nu}{\mu m}
 \end{align*}
 
-This proves that $ \tt{\omega}{\nu}{\mu a}$ is a 1-form in the index a. To show that it is NOT a tensor in the Greek indices, I now change only the frame and not the chart, then,
+This proves that $ \tt{\omega}{\nu}{\mu a}$ is a 1-form in the index $a$. To show that it is NOT a Lorentz tensor in the Greek indices, we now change only the frame and not the chart. 
 
 \begin{align*}
     \tt{\omega}{\nu'}{\mu' a} &= \tt{E'}{ \nu}{} \lera{ \cov{ \tt{E'}{}{ \mu}}{ \partial_a}} \\
@@ -1062,23 +1168,7 @@ This proves that $ \tt{\omega}{\nu}{\mu a}$ is a 1-form in the index a. To show 
 \end{align*}
 The last term shows the inhomogeneous nature of the transformation of $ \tt{\omega}{\nu}{\mu a}$ under LT of the frame.
 
-Our next task is to write down expressions for $ \cov{\tt{A}{\mu}{\nu}}{a}$ just like we know how to expand $ \cov{ A^b{}_c}{a}$ etc. To do that, we follow steps very similar to our treatment of covariant derivatives with Christoffel symbols. In \cref{dummy7} we defined the functions $ \tt{ \omega}{ \mu}{ \nu a}$ as $ \cov{ \tt{E}{}{ \mu}}{ \partial_a} = \tt{ \omega}{ \nu}{ \mu a} \tt{E}{}{ \nu}$. Now we define $ \cov{ \tt{E}{\mu}{}}{ \partial_a} = \tt{ \Omega}{ \mu}{ \nu a} \tt{E}{\nu}{}$. We will show below that, $ \tt{ \Omega}{ \mu}{ \nu a} =- \tt{ \omega}{ \mu}{ \nu a}$. 
-
-
-\begin{align*}
-	& \nabla_{\partial_a}\lera{\tt{E}{\mu}{}\lera{\tt{E}{}{\nu}}} = \lera{\cov{\tt{E}{\mu}{}}{\partial_a}}\lera{\tt{E}{}{\nu}} + \tt{E}{\mu}{}\lera{\cov{\tt{E}{}{\nu}}{\partial_a}} \\
-	\Rightarrow\; & \nabla_{\partial_a}  \lera{ \kron{ \mu}{ \nu}}= \tt{\Omega}{\mu}{\rho a} \tt{E}{\rho}{}\lera{\tt{E}{}{\nu}} + \tt{E}{\mu}{}\lera{\tt{\omega}{\rho}{\mu a} \tt{E}{}{\rho}} \\
-	\Rightarrow\; & 0 = \tt{\Omega}{\mu}{\rho a} \kron{\rho}{\nu} + \tt{\omega}{\rho}{\mu a} \kron{\mu}{\rho} \\
-	\Rightarrow\; & 0 = \tt{\Omega}{\mu}{\nu a}  + \tt{\omega}{\mu}{\nu a} \\
-	\Rightarrow\; & \tt{\Omega}{\mu}{\nu a} = - \tt{\omega}{\mu}{\nu a}
-\end{align*}
-
-This just means,
-
-\begin{align*}
-    \cov{ \tt{E}{\mu}{}}{ \partial_a} = -\tt{ \omega}{ \mu}{ \nu a} \tt{E}{\nu}{} \numberthis \label{dummy8}
-\end{align*}
-
+Our next task is to write down expressions for $ \cov{\tt{A}{\mu}{\nu}}{a}$ just like we know how to expand $ \cov{ A^b{}_c}{a}$ etc. To do that, we follow steps very similar to our treatment of covariant derivatives with Christoffel symbols. 
 
 
 For a (1,1)-tensor $\tt{A}{\mu}{\nu}$, we have $\nabla_a \tt{A}{\mu}{\nu} = \tt{\lera{\nabla_{\partial_a} A}}{\mu}{\nu} $.
@@ -1087,7 +1177,9 @@ For a (1,1)-tensor $\tt{A}{\mu}{\nu}$, we have $\nabla_a \tt{A}{\mu}{\nu} = \tt{
 \begin{align*}
 	\nabla_{\partial_a} A &= \nabla_{\partial_a}\lera{\tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{}} \\
 	&= \lera{\partial_a \tt{A}{\mu}{\nu}} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \lera{\cov{\tt{E}{}{\mu}}{\partial_a}} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \lera{\cov{\tt{E}{\nu}{}}{\partial_a}} \\
+    &= \partial_a \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \tt{\omega}{\rho}{\mu a} \tt{E}{}{\rho} \otimes \tt{E}{\nu}{} - \tt{A}{\mu}{\nu}  \tt{E}{}{\mu} \otimes \lera{  \tt{ \omega}{ \nu}{ \rho a} \tt{E}{ \rho}{}} \\
 	&= \partial_a \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \tt{\omega}{\rho}{\mu a} \tt{E}{}{\rho} \otimes \tt{E}{\nu}{} - \tt{A}{\mu}{\nu} \tt{\omega}{\nu}{\rho a} \tt{E}{}{\mu} \otimes \tt{E}{\rho}{} \\
+    &= \partial_a \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\rho}{\nu} \tt{\omega}{\mu}{\rho a} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} - \tt{A}{\mu}{\rho} \tt{\omega}{\rho}{\nu a} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} \\
 	&= \lera{\partial_a \tt{A}{\mu}{\nu} + \tt{\omega}{\mu}{\rho a} \tt{A}{\rho}{\nu} - \tt{\omega}{\rho}{\nu a} \tt{A}{\mu}{\rho}} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{}
 \end{align*}
 
@@ -1112,14 +1204,14 @@ Therefore,
 
 
 
+ 
 
 
-
-One immediate inquiry is the expression of $ \tt{\omega}{\nu}{\mu a}$ in terms of $ \cris{a}{bc}$. We know that, 
+Lastly, we look for expression of $ \tt{\omega}{\nu}{\mu a}$ in terms of $ \cris{a}{bc}$ (and vice versa). We know that, 
 
 \begin{align*}
-    &\cov{ \tt{A}{ \mu}{}}{ a} =  \lera{\cov{ A^b}{a}} \tt{E}{ \mu}{b}\\
-    & \partial_a \lera{ \tt{A}{ \mu}{}} + \tt{\omega}{\mu}{\rho a} \tt{A}{ \rho}{} = \lera{ \partial_a \tt{A}{b}{} + \cris{b}{ma} \tt{A}{m}{}} \tt{E}{ \mu }{b} \\
+    &\cov{ \tt{A}{ \mu}{}}{ a} =  \cov{ A^b}{a} \; \tt{E}{ \mu}{b}\\
+    & \partial_a  \tt{A}{ \mu}{} + \tt{\omega}{\mu}{\rho a} \tt{A}{ \rho}{} = \lera{ \partial_a \tt{A}{b}{} + \cris{b}{ma} \tt{A}{m}{}} \tt{E}{ \mu }{b} \\
     & \partial_a \lera{ \tt{E}{ \mu}{m} A^m} + \tt{\omega}{\mu}{\rho a} \tt{A}{ \rho}{} = \lera{ \partial_a \tt{A}{b}{} + \cris{b}{ma} \tt{A}{m}{}} \tt{E}{ \mu }{b} \\
     & \partial_a \lera{ \tt{E}{ \mu}{m} A^m} + \tt{\omega}{\mu}{\rho a} \tt{E}{ \rho}{m}\tt{A}{ m}{} = \lera{ \partial_a \tt{A}{b}{} + \cris{b}{ma} \tt{A}{m}{}} \tt{E}{ \mu }{b} \\
     & \tt{A}{ m}{} \partial_a \tt{E}{ \mu}{m} + \tt{E}{ \mu}{m} \partial_a \tt{A}{m}{} + \tt{\omega}{\mu}{\rho a} \tt{E}{ \rho}{m}\tt{A}{ m}{} = \tt{E}{ \mu}{m } \partial_a \tt{A}{m}{} + \cris{n}{ ma} \tt{E}{ \mu}{n} \tt{A}{m}{}\\
@@ -1135,13 +1227,17 @@ One immediate inquiry is the expression of $ \tt{\omega}{\nu}{\mu a}$ in terms o
 Similarly, multiplying both sides of \cref{omegaintermsofcris} with $ \du{E}{ \mu}{p} \tt{E}{ \nu}{q}$ so that the two E's with the Christoffel symbol become Kronecker deltas and ultimately go away, 
 
 \begin{align*}
+    &\tt{\omega}{\mu}{\nu a} \du{E}{ \mu}{p} \tt{E}{ \nu}{q} = \cris{n}{ma}  \tt{E}{ \mu}{n} \du{E}{ \nu}{m} \du{E}{ \mu}{p } \tt{E}{ \nu}{q} - \partial_a \tt{E}{ \mu}{m} \; \du{E}{ \nu}{m} \tt{E}{ \nu}{q} \du{E}{ \mu}{p} \\
     &\tt{\omega}{\mu}{\nu a} \du{E}{ \mu}{p} \tt{E}{ \nu}{q} = \cris{n}{ma} \du{E}{ \mu}{p } \tt{E}{ \mu}{n} \du{E}{ \nu}{m} \tt{E}{ \nu}{q} - \partial_a \tt{E}{ \mu}{m} \; \du{E}{ \nu}{m} \tt{E}{ \nu}{q} \du{E}{ \mu}{p} \\
     & \tt{\omega}{\mu}{\nu a} \du{E}{ \mu}{p} \tt{E}{ \nu}{q} = \cris{n}{ma} \kron{p}{n} \kron{m}{q} - \partial_a \tt{E}{ \mu}{m} \kron{m}{q} \du{E}{ \mu}{p} \\
     & \tt{\omega}{\mu}{\nu a} \du{E}{ \mu}{p} \tt{E}{ \nu}{q}= \cris{p}{qa} - \partial_a \tt{E}{ \mu}{q} \; \du{E}{ \mu}{p} \\
     & \cris{p}{qa} = \tt{\omega}{\mu}{\nu a} \du{E}{ \mu}{p} \tt{E}{ \nu}{q} + \partial_a \tt{E}{ \mu}{q} \; \du{E}{ \mu}{p} \\
-    & \text{Just replace p with m, q with n, and swap $ \mu$ and $ \nu$} \\
-    & \cris{m}{na} = \tt{\omega}{\nu}{\mu a} \du{E}{ \nu}{ m} \tt{E}{ \mu}{n} + \lera{\partial_a \tt{E}{ \nu}{n} } \du{E}{ \nu}{m} \numberthis \label{crisintermsofomega} \\
+    & \text{Just replace $p$ with $ m$ and $ q$ with $n$,} \\
+    & \cris{m}{na} = \tt{ \omega}{ \mu}{ \nu a } \du{E}{ \mu}{m} \tt{E}{ \nu}{n} + \partial_a \tt{E}{ \mu}{n} \; \du{E}{ \mu}{m}  \numberthis \label{crisintermsofomega} \\
 \end{align*}
+
+
+\subsubsection{Ricci Rotation Coefficients}
 
 
 This leaves one more quantity to define in this section, called the Ricci rotation coefficients. It is basically the connection 1-form expressed in the tetrad basis instead of the coordinate basis. That is, while a connection 1-form $ \tt{\omega}{\nu}{\mu a}$ has the 1-form index ``a'' from the coordinate basis, the Ricci rotation coefficient $ \tt{\omega}{\nu}{\mu \rho}$ is the connection 1-form expanded in terms of $ \{ \tt{E}{ \mu}{}\}$. 
@@ -1161,27 +1257,31 @@ Another way to express the Ricci rotation coefficient is, $ \tt{\omega}{\nu}{\mu
 \end{align*}
 
 
-Now, our task is to write an expression for $ \cov{\tt{A}{\mu}{\nu}}{ \alpha}$ just like we showed how to expand $ \cov{ A^\mu{}_\nu}{a}$ etc. To do that, we follow steps very similar to what we have done in the previous case. First, we claim that $\nabla_{\tt{E}{}{\alpha}} \tt{E}{\beta}{} = - \tt{\omega}{\beta}{\mu\alpha} \tt{E}{\mu}{}$. This is easily shown, $ \nabla_{\tt{E}{}{\alpha}} \tt{E}{\beta}{}= \nabla_{ \lera{E_\alpha{}^a \partial_a}} \tt{E}{\beta}{} = E_\alpha{}^a \nabla_{\partial_a}E^{\beta}= -E_\alpha{}^a \omega^{ \beta}{}_{ \mu a} E^{\mu}= - \tt{ \omega}{ \beta}{ \mu \alpha} E^{\mu} $.
+The definition $ \tt{ \omega}{ \mu}{ \alpha \beta}= \tt{E}{ \mu}{} ( \cov{ \tt{E}{}{ \alpha}}{ \tt{E}{}{ \beta}})$ is just another way of saying,
 
+\begin{align*}
+    \cov{ \tt{E}{}{ \beta}}{ \tt{E}{}{ \alpha}} &= \tt{ \omega}{ \mu}{ \beta \alpha} \tt{E}{}{ \mu} \\
+\end{align*}
 
+We can also show that $\nabla_{\tt{E}{}{\alpha}} \tt{E}{\beta}{} = - \tt{\omega}{\beta}{\mu\alpha} \tt{E}{\mu}{}$. To see this, notice that, $ \nabla_{\tt{E}{}{\alpha}} \tt{E}{\beta}{}= \nabla_{ \lera{E_\alpha{}^a \partial_a}} \tt{E}{\beta}{} = E_\alpha{}^a \nabla_{\partial_a}E^{\beta}= -E_\alpha{}^a \omega^{ \beta}{}_{ \mu a} E^{\mu}= - \tt{ \omega}{ \beta}{ \mu \alpha} E^{\mu} $.
 
-
-
-
-
-Take the $(1,1)$ tensor $\tt{A}{\mu}{\nu}$. We know that, $\nabla_\alpha \tt{A}{\mu}{\nu} = \tt{\lera{\nabla_{\tt{E}{}{\alpha}} A}}{\mu}{\nu} $. Then,
+Take the $(1,1)$ tensor $\tt{A}{\mu}{\nu}$. We want to write an expression for $ \cov{\tt{A}{\mu}{\nu}}{ \alpha}$ just like we showed how to expand $ \cov{ A^\mu{}_\nu}{a}$ etc. To do that, we follow steps very similar to what we have done in the previous case. We know that, $\nabla_\alpha \tt{A}{\mu}{\nu} = \tt{\lera{\nabla_{\tt{E}{}{\alpha}} A}}{\mu}{\nu} $. Then,
 \begin{align*}
 	\nabla_\alpha A &= \nabla_{\tt{E}{}{\alpha}} A \\
-	&= \nabla_{\tt{E}{}{\alpha}}\lera{\tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{}} \\
-	&= \tt{E}{}{\alpha}\lera{\tt{A}{\mu}{\nu}} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \lera{\nabla_{\tt{E}{}{\alpha}} \tt{E}{}{\mu}} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \nabla_{\tt{E}{}{\alpha}} \tt{E}{\nu}{} \\
-	&= \du{E}{\alpha}{a} \partial_a \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \tt{\omega}{\rho}{\mu\alpha} \tt{E}{}{\rho} \otimes \tt{E}{\nu}{}- \tt{A}{\mu}{\nu} \tt{\omega}{\nu}{\rho\alpha} \tt{E}{}{\mu} \otimes \tt{E}{\rho}{} \\
-	&= \lera{\du{E}{\alpha}{a} \partial_a \tt{A}{\mu}{\nu} + \tt{\omega}{\mu}{\rho\alpha} \tt{A}{\rho}{\nu} - \tt{\omega}{\rho}{\nu\alpha} \tt{A}{\mu}{\rho}} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{}
+	&= \nabla_{\tt{E}{}{\alpha}}(\tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes \tt{E}{\nu}{}) \\
+	&= \tt{E}{}{\alpha}(\tt{A}{\mu}{\nu}) \tt{E}{}{\mu} \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} (\nabla_{\tt{E}{}{\alpha}} \tt{E}{}{\mu}) \otimes \tt{E}{\nu}{} + \tt{A}{\mu}{\nu} \tt{E}{}{\mu} \otimes (\nabla_{\tt{E}{}{\alpha}} \tt{E}{\nu}{}) \\
+    &=  \tt{E}{}{ \alpha} ( \tt{A}{ \mu}{ \nu}) \tt{E}{}{ \mu}  \otimes \tt{E}{ \nu}{} + \tt{A}{ \mu}{ \nu} \tt{ \omega}{ \rho}{ \mu \alpha} \tt{E}{}{ \rho} \otimes \tt{E}{ \nu}{} + \tt{A }{ \mu}{ \nu} \tt{E}{}{ \mu} \otimes (- \tt{ \omega}{ \nu}{ \rho \alpha} \tt{E}{ \rho}{})\\
+    &= \tt{E}{}{ \alpha} ( \tt{A}{ \mu}{ \nu}) \tt{E}{}{ \mu}  \otimes \tt{E}{ \nu}{} + \tt{ \omega}{ \rho}{ \mu \alpha} \tt{A}{ \mu}{ \nu} \tt{E}{}{ \rho} \otimes \tt{E}{ \nu}{} - \tt{ \omega}{ \nu}{ \rho \alpha} \tt{A }{ \mu}{ \nu} \tt{E}{}{ \mu} \otimes  \tt{E}{ \rho}{}\\ 
+    &= \tt{E}{}{ \alpha} ( \tt{A}{ \mu}{ \nu}) \tt{E}{}{ \mu}  \otimes \tt{E}{ \nu}{} + \tt{ \omega}{ \mu}{ \rho \alpha} \tt{A}{ \rho}{ \nu} \tt{E}{}{ \mu} \otimes \tt{E}{ \nu}{} - \tt{ \omega}{ \rho}{ \nu \alpha} \tt{A }{ \mu}{ \rho} \tt{E}{}{ \mu} \otimes  \tt{E}{ \nu}{}\\
+	&= (\tt{E}{}{ \alpha} ( \tt{A}{ \mu}{ \nu}) + \tt{\omega}{\mu}{\rho\alpha} \tt{A}{\rho}{\nu} - \tt{\omega}{\rho}{\nu\alpha} \tt{A}{\mu}{\rho}) \tt{E}{}{\mu} \otimes \tt{E}{\nu}{}
 \end{align*}
 Hence,
 \begin{align*}
 	\nabla_\alpha \tt{A}{\mu}{\nu} = \partial_\alpha \tt{A}{\mu}{\nu} + \tt{\omega}{\mu}{\rho\alpha} \tt{A}{\rho}{\nu} - \tt{\omega}{\rho}{\nu\alpha} \tt{A}{\mu}{\rho} \numberthis \label{dummy10}
 \end{align*}
-where I defined, $\partial_\alpha \tt{A}{\mu}{\nu} \equiv \du{E}{\alpha}{a} \partial_a \tt{A}{\mu}{\nu}$. We can always go back and forth between different kinds of indices. For example, for a $(0,1)$-tensor $A$,
+where we have used the notation $\partial_\alpha \tt{A}{\mu}{\nu} \equiv \tt{E}{}{ \alpha} ( \tt{A}{ \mu}{ \nu})$ just to make the formula \cref{dummy10} look more like a usual covariant derivative formula.
+
+As with any other tensor, we can always go back and forth between different kinds of indices in the cases where covariant derivatives are involved. For example, for a $(0,1)$-tensor $A$,
 \begin{align*}
 	\nabla_\mu A_\nu &= \nabla_a A_b \du{E}{\mu}{a} \du{E}{\nu}{b} \\
 	\nabla_a A_b &= \nabla_\mu A_\nu \tt{E}{\mu}{a} \tt{E}{\nu}{b}
@@ -1193,17 +1293,17 @@ We can define the fully lowered version of the Ricci rotation coefficients by lo
     \omega_{\alpha\beta\mu} := g\left(  \nabla_\mu E_\beta , E_\alpha\right) \numberthis \label{dummy14}
 \end{align*}
 
-Now we need to show that this alternate definition captures the definition of $ \tt{ \omega }{ }{ \alpha \beta \mu }= \eta_{ \alpha \rho} \tt{ \omega}{ \rho}{ \beta \mu}$.
+We can quickly show that this alternate definition is equivalent to the definition $ \tt{ \omega }{ }{ \alpha \beta \mu }= \eta_{ \alpha \rho} \tt{ \omega}{ \rho}{ \beta \mu}$.
 
 \begin{align*}
 \omega_{ \alpha \beta \mu } &= g\left( E_{ \alpha }, \nabla_{ \mu} E_{ \beta}\right) \\
-&= g_{ab } E_{\alpha}{}^{a}\, \omega^{\rho}{}_{\beta \mu} E_{\rho}{}^{b} \\
-&= E_{\alpha b} E_{\rho}{}^{b}\, \omega^{\rho}{}_{\beta \mu} \\
-&= \eta_{\alpha \sigma} E^{\sigma}{}_{b} E_{\rho}{}^{b}\, \omega^{\rho}{}_{ \beta \mu} \\
-&= \eta_{\alpha \sigma}\, \delta^{\sigma}_{\rho}\, \omega^{\rho}{}_{\beta \mu} \\
-&= \eta_{\alpha \rho}\, \omega^{\rho}{}_{\beta  \mu} \\
-&= \omega_{\alpha \beta \mu}
+&= g ( \tt{E}{}{ \alpha}, \tt{ \omega}{ \rho}{ \beta \mu} \tt{E}{}{ \rho})\\
+& \text{Taking the components in the frame basis,} \\
+&= \eta_{ \sigma \tau} \kron{ \sigma }{ \alpha} \kron{ \tau}{ \rho} \tt{ \omega}{ \rho}{ \beta \mu}\\
+&= \tt{ \eta}{ }{ \alpha \rho} \tt{ \omega}{ \rho}{ \beta \mu}\\
 \end{align*}
+
+In our later studies of the NP formalism, the fully lowered version of the Ricci rotation coefficients will be used more often. For that purpose, we urge the reader to notice the ordering of the indices in the definition \cref{dummy14}. it is rather easy to remember!
 
 An important property of the Ricci rotation coefficients is the antisymmetry in the first two indices. $ \tt{ \omega}{}{ \mu \nu \alpha}= -\tt{ \omega}{}{ \nu \mu \alpha}$
 
@@ -1227,6 +1327,7 @@ The crucial step in the proof was the constancy of $ \tt{ \eta}{}{ \mu \nu}$ whi
 Based on the antisymmetry property, there are 24 independent Ricci rotation coefficients. 
 
 The following proposition will help us in some of the calculations. It expresses the covariant derivative of tetrad vectors in terms of the Ricci rotation coefficients.
+\textcolor{blue}{Well, I forgot how important it is, so for now, let me just mark this as a suspect and I will come back later if I find any good use of the following rather ugly identity.}
 
 
 
@@ -1249,8 +1350,7 @@ $\nabla_a E_{\mu k} = E^{\beta}{}_a\, \omega_{\alpha\mu\beta} E^{\alpha}{}_k $
 
 
 
-\textcolor{blue}{Maybe some more words about the commutations of the tetrads and how that puts constraints on the Ricci rotation coefficients. }
-
+hhhhhhhhEDITED UP TO THIShhhhhhhhhhhhhhhhhhhhh
 
 
 \subsubsection{Lie Bracket of Tetrads and Structure Constants}
@@ -1282,6 +1382,7 @@ The coefficients $C^{\mu}{}_{\alpha\beta}$ are called structure constants. These
 
 
 
+\textcolor{blue}{Maybe some more words about the commutations of the tetrads and how that puts constraints on the Ricci rotation coefficients. }
 
 
 \subsubsection{The Lambda Symbol}
@@ -1503,7 +1604,7 @@ The spin coefficients are given by,
     \beta &= \frac{s}{2}\lera{n^a \Ndelta l_a + m^a \Ndelta \overline{m}_a} = \frac{s}{2}\lera{\tt{ \omega}{}{213}+ \tt{ \omega}{}{343}}
 \end{align*}
 \tcblower
-\centering\textbf{My convention ($s=-1$)}\strut
+\centering\textbf{Our convention ($s=-1$)}\strut
 \begin{align*}
     \kappa &= -m^a \ND l_a = -\tt{ \omega}{}{311} \\
     \sigma &= -m^a \Ndelta l_a = -\tt{ \omega}{}{313} \\
@@ -1542,7 +1643,7 @@ The Weyl scalars are given by,
     \Psi_4 &= -sq \; C_{abcd} n^a \overline{m}^b n^c \overline{m}^d = -sq \; C_{2424}
 \end{align*}
 \tcblower
-\centering\textbf{My convention ($s=-1,\ q=+1,\ sq=-1$)}\strut
+\centering\textbf{Our convention ($s=-1,\ q=+1,\ sq=-1$)}\strut
 \begin{align*}
     \Psi_0 &= C_{abcd} l^a m^b l^c m^d = C_{1313} \\
     \Psi_1 &= C_{abcd} l^a n^b l^c m^d = C_{1213} \\
@@ -1578,7 +1679,7 @@ The Ricci scalars are given by,
     \Lambda &= \frac{-sq}{24} R
 \end{align*}
 \tcblower
-\centering\textbf{My convention ($s=-1,\ q=+1,\ sq=-1$)}\strut
+\centering\textbf{Our convention ($s=-1,\ q=+1,\ sq=-1$)}\strut
 \begin{align*}
     \Phi_{00} &= \frac{1}{2} \tt{R}{}{ab} l^a l^b = \frac{1}{2} \tt{R}{}{11} \\
     \Phi_{01} &= \frac{1}{2} \tt{R}{}{ab} l^a m^b = \frac{1}{2} \tt{R}{}{13} \\
