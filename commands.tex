@@ -77,7 +77,12 @@
 \newcommand{\vr}{\Vec{r}}
 
 % Newman--Penrose directional derivatives (change the look here)
-\newcommand{\ND}{D}                       % l^a \nabla_a
-\newcommand{\NDelta}{{\Delta_{\text{op}}}}            % n^a \nabla_a
-\newcommand{\Ndelta}{\delta}              % m^a \nabla_a
-\newcommand{\Ndeltabar}{\overline{\delta}} % \overline{m}^a \nabla_a
+\newcommand{\ND}{D}                       % l^\mu \nabla_\mu
+% n^\mu \nabla_\mu: a Delta with a double right side, as in Chandrasekhar (sizes in em, so it scales in subscripts)
+\newcommand{\NDelta}{\mathord{\text{\tikz[baseline=0pt,line width=.045em,line join=miter,line cap=butt]{%
+    \useasboundingbox (0,0) rectangle (.833em,.7em);
+    \draw (.046em,.0225em)--(.786em,.0225em)--(.416em,.7em)--cycle; % triangle
+    \draw (.656em,.0225em)--(.351em,.581em);                        % second right line
+}}}}
+\newcommand{\Ndelta}{\delta}              % m^\mu \nabla_\mu
+\newcommand{\Ndeltabar}{\overline{\delta}} % \overline{m}^\mu \nabla_\mu
